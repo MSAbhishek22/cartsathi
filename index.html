@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CartSathi — jo cart chhoot gaya, uska message pehle se likha hua</title>
+<meta name="description" content="CartSathi ek screen hai jo WhatsApp clothing seller ke chhoote hue cart ke liye follow-up message pehle se likh deti hai — kharidne wale ki apni bhasha mein, sirf cart ke asal numbers ke saath.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="thread-line" aria-hidden="true"></div>
+
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-mark" aria-hidden="true">CS</span>
+    <span class="brand-name">CartSathi</span>
+  </div>
+  <span class="pill pill-sample">Sample data — demo dukaan</span>
+</header>
+
+<main>
+  <section class="hero">
+    <h1>Jo cart chhoot gaya, uska message <em>pehle se likha hua</em> — kharidne wale ki apni bhasha mein.</h1>
+    <div class="pso">
+      <div class="pso-card">
+        <h2>Problem</h2>
+        <p>Buyer kurti cart me daalti hai, checkout par delivery charge dekh kar tab band kar deti hai. Seller ko ghanton baad pata chalta hai — aur tab bhi samajh nahi aata kya likhe, kis bhasha me likhe. Follow-up kabhi jaata hi nahi.</p>
+      </div>
+      <div class="pso-arrow" aria-hidden="true">→</div>
+      <div class="pso-card">
+        <h2>Solution</h2>
+        <p>CartSathi woh ek screen hai jo seller kholti hai. Har chhoote hue cart ke liye ek chhota WhatsApp message taiyaar milta hai — cart ki ek asal wajah ke saath, aur sirf usi cart ke sachhe numbers ke saath.</p>
+      </div>
+      <div class="pso-arrow" aria-hidden="true">→</div>
+      <div class="pso-card">
+        <h2>Outcome</h2>
+        <p>Seller padhti hai, ek tap par bhejti hai. Kuch bhi apne aap nahi jaata. Jo number store ke paas pakka nahi, us par message banta hi nahi — screen wajah bata deti hai.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="workbench" aria-label="CartSathi ki kaam wali screen">
+    <div class="wb-head">
+      <h2>Aaj ke chhoote hue cart <span class="wb-store">· Kesar Kurtis (sample dukaan)</span></h2>
+      <p class="wb-note">Kisi cart par tap karo — wajah aur taiyaar message saamne aa jayega. Ye saare cart sample data hain.</p>
+    </div>
+    <div class="wb-grid">
+      <ul class="cart-list" id="cartList"></ul>
+      <div class="detail" id="detail" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section class="bench" aria-label="CartReason-40 test">
+    <h2>CartReason-40 — khud ko parkha hua</h2>
+    <p class="bench-intro">
+      40 sample cart, har ek pehle se tag kiya hua ki woh kis wajah se chhoota tha.
+      Engine ko wahi 40 diye aur do cheezein naapien: <strong>wajah kitni baar sahi pakdi</strong>,
+      aur <strong>draft ka har number cart se milta hai ya nahi</strong>.
+      Neeche wale number isi page par, abhi, aapke browser me chala kar nikale gaye hain —
+      server par chhupa koi daawa nahi. Ye sample data ke number hain, asal duniya ka recovery rate nahi.
+    </p>
+    <div class="bench-cards" id="benchCards"></div>
+    <div class="bench-table-wrap">
+      <table class="bench-table" id="benchTable">
+        <thead><tr><th>Wajah</th><th>Sahi pakdi</th><th>Kul</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <p class="bench-miss" id="benchMiss"></p>
+  </section>
+
+  <section class="honest">
+    <h2>Saaf-saaf baatein</h2>
+    <ul>
+      <li><strong>Kuch apne aap nahi bhejta.</strong> Har message seller padhti hai aur khud tap karke bhejti hai.</li>
+      <li><strong>Koi number banta nahi hai.</strong> Draft ka har ₹ wala number usi cart ya store ke data se aata hai — aur page khud use jaanchta hai. Galat number ghusao, jaanch fail kar degi.</li>
+      <li><strong>Data purana ya adhoora ho to draft ruk jaata hai.</strong> Upar ek cart aisa hi hai — delivery charge pakka nahi, isliye message bana hi nahi.</li>
+      <li><strong>Ye demo hai.</strong> Dukaan, buyer aur cart — sab sample data. Koi asal user ya recovery rate ka daawa nahi hai.</li>
+      <li><strong>Ek seller, ek tarah ki dukaan.</strong> CartSathi abhi sirf WhatsApp par kapde bechne wali ek-akeli seller ke liye hai. Baaki dukaanen baad ki baat hai.</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <p>CartSathi — Code to Cart (KartAI) buildathon ke liye banaya gaya, 28–29 Nov 2026. Saara kaam 28 Nov 2026, 00:00 IST ke baad shuru hua.</p>
+  <p class="foot-small">Reason rules aur draft likhne ka tareeka is app ka apna code hai — koi AI model runtime par call nahi hota, isliye har natija dobara waisa hi niklega jaisa bench me nikla.</p>
+</footer>
+
+<script src="data.js"></script>
+<script src="carts40.js"></script>
+<script src="engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
