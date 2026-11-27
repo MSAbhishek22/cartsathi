@@ -1,0 +1,349 @@
+{
+  "bench": "CartReason-40",
+  "ranAt": "2026-11-27T18:36:47.802Z",
+  "dataKind": "sample data — fictional demo store, no real buyers",
+  "total": 40,
+  "reasonCorrect": 38,
+  "drafted": 40,
+  "truthOk": 40,
+  "perReason": {
+    "delivery": {
+      "total": 10,
+      "correct": 10
+    },
+    "size": {
+      "total": 10,
+      "correct": 10
+    },
+    "price": {
+      "total": 10,
+      "correct": 9
+    },
+    "comparing": {
+      "total": 10,
+      "correct": 9
+    }
+  },
+  "rows": [
+    {
+      "id": "cr40-01",
+      "tagged": "delivery",
+      "got": "delivery",
+      "reasonOk": true,
+      "truthOk": true,
+      "badFigures": []
+    },
+    {
+      "id": "cr40-02",
+      "tagged": "delivery",
+      "got": "delivery",
+      "reasonOk": true,
+      "truthOk": true,
+      "badFigures": []
+    },
+    {
+      "id": "cr40-03",
+      "tagged": "delivery",
+      "got": "delivery",
+      "reasonOk": true,
+      "truthOk": true,
+      "badFigures": []
+    },
+    {
+      "id": "cr40-04",
+      "tagged": "delivery",
+      "got": "delivery",
+      "reasonOk": true,
+      "truthOk": true,
+      "badFigures": []
+    },
+    {
+      "id": "cr40-05",
+      "tagged": "delivery",
+      "got": "delivery",
+      "reasonOk": true,
+      "truthOk": true,
+      "badFigures": []
+    },
+    {
+      "id": "cr40-06",
+      "tagged": "delivery",
+      "got": "delivery",
+      "reasonOk": true,
+      "truthOk": true,
+      "badFigures": []
+    },
+    {
+      "id": "cr40-07",
+      "tagged": "delivery",
+      "got": "delivery",
+      "reasonOk": true,
+      "truthOk": true,
+      "badFigures": []
+    },
+    {
+      "id": "cr40-08",
+      "tagged": "delivery",
+      "got": "delivery",
+      "reasonOk": true,
+      "truthOk": true,
+      "badFigures": []
+    },
+    {
+      "id": "cr40-09",
+      "tagged": "delivery",
+      "got": "delivery",
+      "reasonOk": true,
+      "truthOk": true,
+      "badFigures": []
+    },
+    {
+      "id": "cr40-10",
+      "tagged": "delivery",
+      "got": "delivery",
+      "reasonOk": true,
+      "truthOk": true,
+      "badFigures": []
+    },
+    {
+      "id": "cr40-11",
+      "tagged": "size",
+      "got": "size",
+      "reasonOk": true,
+      "truthOk": true,
+      "badFigures": []
+    },
+    {
+      "id": "cr40-12",
+      "tagged": "size",
+      "got": "size",
+      "reasonOk": true,
+      "truthOk": true,
+      "badFigures": []
+    },
+    {
+      "id": "cr40-13",
+      "tagged": "size",
+      "got": "size",
+      "reasonOk": true,
+      "truthOk": true,
+      "badFigures": []
+    },
+    {
+      "id": "cr40-14",
+      "tagged": "size",
+      "got": "size",
+      "reasonOk": true,
+      "truthOk": true,
+      "badFigures": []
+    },
+    {
+      "id": "cr40-15",
+      "tagged": "size",
+      "got": "size",
+      "reasonOk": true,
+      "truthOk": true,
+      "badFigures": []
+    },
+    {
+      "id": "cr40-16",
+      "tagged": "size",
+      "got": "size",
+      "reasonOk": true,
+      "truthOk": true,
+      "badFigures": []
+    },
+    {
+      "id": "cr40-17",
+      "tagged": "size",
+      "got": "size",
+      "reasonOk": true,
+      "truthOk": true,
+      "badFigures": []
+    },
+    {
+      "id": "cr40-18",
+      "tagged": "size",
+      "got": "size",
+      "reasonOk": true,
+      "truthOk": true,
+      "badFigures": []
+    },
+    {
+      "id": "cr40-19",
+      "tagged": "size",
+      "got": "size",
+      "reasonOk": true,
+      "truthOk": true,
+      "badFigures": []
+    },
+    {
+      "id": "cr40-20",
+      "tagged": "size",
+      "got": "size",
+      "reasonOk": true,
+      "truthOk": true,
+      "badFigures": []
+    },
+    {
+      "id": "cr40-21",
+      "tagged": "price",
+      "got": "price",
+      "reasonOk": true,
+      "truthOk": true,
+      "badFigures": []
+    },
+    {
+      "id": "cr40-22",
+      "tagged": "price",
+      "got": "price",
+      "reasonOk": true,
+      "truthOk": true,
+      "badFigures": []
+    },
+    {
+      "id": "cr40-23",
+      "tagged": "price",
+      "got": "price",
+      "reasonOk": true,
+      "truthOk": true,
+      "badFigures": []
+    },
+    {
+      "id": "cr40-24",
+      "tagged": "price",
+      "got": "price",
+      "reasonOk": true,
+      "truthOk": true,
+      "badFigures": []
+    },
+    {
+      "id": "cr40-25",
+      "tagged": "price",
+      "got": "price",
+      "reasonOk": true,
+      "truthOk": true,
+      "badFigures": []
+    },
+    {
+      "id": "cr40-26",
+      "tagged": "price",
+      "got": "price",
+      "reasonOk": true,
+      "truthOk": true,
+      "badFigures": []
+    },
+    {
+      "id": "cr40-27",
+      "tagged": "price",
+      "got": "price",
+      "reasonOk": true,
+      "truthOk": true,
+      "badFigures": []
+    },
+    {
+      "id": "cr40-28",
+      "tagged": "price",
+      "got": "price",
+      "reasonOk": true,
+      "truthOk": true,
+      "badFigures": []
+    },
+    {
+      "id": "cr40-29",
+      "tagged": "price",
+      "got": "price",
+      "reasonOk": true,
+      "truthOk": true,
+      "badFigures": []
+    },
+    {
+      "id": "cr40-30",
+      "tagged": "comparing",
+      "got": "comparing",
+      "reasonOk": true,
+      "truthOk": true,
+      "badFigures": []
+    },
+    {
+      "id": "cr40-31",
+      "tagged": "comparing",
+      "got": "comparing",
+      "reasonOk": true,
+      "truthOk": true,
+      "badFigures": []
+    },
+    {
+      "id": "cr40-32",
+      "tagged": "comparing",
+      "got": "comparing",
+      "reasonOk": true,
+      "truthOk": true,
+      "badFigures": []
+    },
+    {
+      "id": "cr40-33",
+      "tagged": "comparing",
+      "got": "comparing",
+      "reasonOk": true,
+      "truthOk": true,
+      "badFigures": []
+    },
+    {
+      "id": "cr40-34",
+      "tagged": "comparing",
+      "got": "comparing",
+      "reasonOk": true,
+      "truthOk": true,
+      "badFigures": []
+    },
+    {
+      "id": "cr40-35",
+      "tagged": "comparing",
+      "got": "comparing",
+      "reasonOk": true,
+      "truthOk": true,
+      "badFigures": []
+    },
+    {
+      "id": "cr40-36",
+      "tagged": "comparing",
+      "got": "comparing",
+      "reasonOk": true,
+      "truthOk": true,
+      "badFigures": []
+    },
+    {
+      "id": "cr40-37",
+      "tagged": "comparing",
+      "got": "comparing",
+      "reasonOk": true,
+      "truthOk": true,
+      "badFigures": []
+    },
+    {
+      "id": "cr40-38",
+      "tagged": "comparing",
+      "got": "comparing",
+      "reasonOk": true,
+      "truthOk": true,
+      "badFigures": []
+    },
+    {
+      "id": "cr40-39",
+      "tagged": "comparing",
+      "got": "delivery",
+      "reasonOk": false,
+      "truthOk": true,
+      "badFigures": []
+    },
+    {
+      "id": "cr40-40",
+      "tagged": "price",
+      "got": "size",
+      "reasonOk": false,
+      "truthOk": true,
+      "badFigures": []
+    }
+  ]
+}
