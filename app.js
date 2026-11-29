@@ -137,6 +137,16 @@
     '<div class="bench-card"><div class="bc-num">' + res.truthOk + "/" + res.drafted + '</div><div class="bc-label">draft ka har number sach (draft truth)</div></div>' +
     '<div class="bench-card"><div class="bc-num">0</div><div class="bc-label">message apne aap bheje gaye — hamesha zero</div></div>';
 
+  /* Same bench result, repeated as the proof strip on the first screen.
+     Presentation only — the numbers come from the res object above. */
+  var proofEl = document.getElementById("proofStrip");
+  if (proofEl) {
+    proofEl.innerHTML =
+      '<div class="proof-cell"><div class="bc-num">' + res.reasonCorrect + "/40</div><div class=\"bc-label\">wajah sahi pakdi (reason accuracy)</div></div>" +
+      '<div class="proof-cell"><div class="bc-num">' + res.truthOk + "/" + res.drafted + '</div><div class="bc-label">draft ka har number sach (draft truth)</div></div>' +
+      '<div class="proof-cell"><div class="bc-num">0</div><div class="bc-label">message apne aap bheje gaye — hamesha zero</div></div>';
+  }
+
   var tbody = document.querySelector("#benchTable tbody");
   var labels = { delivery: "Delivery charge", price: "Daam ka doubt", size: "Size ka doubt", comparing: "Sirf dekh-bhaal" };
   Object.keys(res.perReason).forEach(function (r) {

@@ -14,8 +14,9 @@
   --ink: #2b1a17;
   --ink-soft: #5d4a42;
   --gold: #c9a24b;
-  --green: #1e9e50;
-  --green-deep: #157347;
+  --bronze: #85661a;
+  --green: #157347;
+  --green-deep: #0f5c37;
   --line: #e5d5bd;
   --shadow: 0 10px 30px rgba(71, 16, 25, 0.10);
   --radius: 16px;
@@ -27,6 +28,7 @@ html { scroll-behavior: smooth; }
 
 body {
   margin: 0;
+  font-size: 16px;
   color: var(--ink);
   font-family: "Inter", "Noto Sans Devanagari", system-ui, -apple-system, "Segoe UI", sans-serif;
   background:
@@ -45,7 +47,7 @@ body {
 }
 
 .topbar {
-  max-width: 1080px;
+  max-width: 1240px;
   margin: 0 auto;
   padding: 18px 20px 0;
   display: flex;
@@ -89,9 +91,9 @@ body {
   background: rgba(255, 253, 248, 0.7);
 }
 
-main { max-width: 1080px; margin: 0 auto; padding: 0 20px 40px; }
+main { max-width: 1240px; margin: 0 auto; padding: 0 20px 40px; }
 
-.hero { padding: 30px 0 8px; }
+.hero { padding: 30px 0 0; }
 
 .hero h1 {
   font-family: "Fraunces", Georgia, "Noto Serif Devanagari", serif;
@@ -125,7 +127,7 @@ main { max-width: 1080px; margin: 0 auto; padding: 0 20px 40px; }
   font-size: 13px;
   letter-spacing: 1.6px;
   text-transform: uppercase;
-  color: var(--gold);
+  color: var(--bronze);
 }
 
 .pso-card p { margin: 0; font-size: 15px; color: var(--ink-soft); }
@@ -137,7 +139,25 @@ main { max-width: 1080px; margin: 0 auto; padding: 0 20px 40px; }
   font-weight: 700;
 }
 
-.workbench { margin-top: 34px; }
+.proof { margin-top: 26px; }
+
+.proof-strip {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  background: var(--maroon);
+  border-radius: var(--radius);
+  padding: 18px;
+  box-shadow: var(--shadow);
+}
+
+.proof-cell { flex: 1 1 200px; color: var(--cream); }
+.proof-cell .bc-num { font-family: "Fraunces", Georgia, serif; font-size: 38px; font-weight: 700; line-height: 1; }
+.proof-cell .bc-label { font-size: 13.5px; opacity: 0.92; margin-top: 6px; }
+
+.proof-note { font-size: 13px; color: var(--ink-soft); margin: 8px 2px 0; }
+
+.workbench { margin-top: 26px; }
 
 .wb-head h2 {
   font-family: "Fraunces", Georgia, serif;
@@ -347,8 +367,26 @@ footer {
   font-size: 14px;
 }
 
-footer p { margin: 4px auto; max-width: 1080px; }
+footer p { margin: 4px auto; max-width: 1240px; }
 .foot-small { font-size: 12.5px; }
+
+@media (max-width: 560px) {
+  .topbar { padding: 12px 16px 0; }
+  .brand-mark { width: 32px; height: 32px; font-size: 13px; }
+  .brand-name { font-size: 22px; }
+  main { padding: 0 16px 32px; }
+  .hero { padding-top: 20px; }
+  .hero h1 { font-size: 26px; margin-bottom: 14px; }
+  .pso-card { padding: 12px 14px; }
+  .pso-card p { font-size: 14px; }
+  .proof { margin-top: 18px; }
+  .proof-strip { flex-wrap: nowrap; gap: 8px; padding: 12px; }
+  .proof-cell { flex: 1 1 0; }
+  .proof-cell .bc-num { font-size: 25px; }
+  .proof-cell .bc-label { font-size: 11px; line-height: 1.35; }
+  .proof-note { font-size: 12px; }
+  .detail { padding: 16px; }
+}
 
 @keyframes rise {
   from { opacity: 0; transform: translateY(8px); }
